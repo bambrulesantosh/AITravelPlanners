@@ -1,11 +1,6 @@
 langchain
-langchain-core
-langchain-community
-langchain-astradb
-langchain_huggingface
-langchain-groq
-datasets
+langchain_core
+langchain_groq
+langchain_community
 python-dotenv
-pandas
-flask
-prometheus_client
+streamlit
